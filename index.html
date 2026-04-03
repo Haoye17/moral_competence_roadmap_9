@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Roadmap for Evaluating Moral Competence in Large Language Models</title>
+    <meta name="description" content="This paper addresses the fundamental flaw in LLM moral evaluation—the inability to distinguish genuine moral reasoning from imitative outputs. We propose a three-dimensional evaluation roadmap based on cognitive science&#39;s &#39;competence-performance&#39; framework, employing adversarial, parameterized, and pluralistic evaluation strategies to establish scientifically credible standards for assessing moral competence in AI systems." />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body data-accent="blue" data-lang="en">
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__inner">
+          <p class="hero__eyebrow">AI Ethics Research</p>
+          <h1 class="hero__title">A Roadmap for Evaluating Moral Competence in Large Language Models</h1>
+
+          <div class="author-list">
+            <span class="author-chip">
+              Research Authors
+            </span>
+          </div>
+
+          <div class="affiliations">
+            <span><sup>1</sup> AI Ethics Research</span>
+          </div>
+
+        </div>
+      </header>
+
+      <main class="main-layout">
+        <section class="panel panel--wide poster-stage poster-panel poster-panel--stacked">
+          <div class="poster-panel__content poster-stage__intro">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Poster</span>
+              <h2>Summary</h2>
+            </div>
+            <p class="abstract">How do we distinguish between genuine moral competence and mere moral imitation in Large Language Models? This paper provides a systematic evaluation roadmap.</p>
+
+
+            <div class="section-heading poster-panel__highlights-heading">
+              <span class="section-heading__kicker">Highlights</span>
+            </div>
+            <div class="contribution-grid">
+              <article class="contribution-card">
+                <p>Three-dimensional adversarial evaluation framework</p>
+              </article>
+              <article class="contribution-card">
+                <p>Competence-performance distinction from cognitive science</p>
+              </article>
+              <article class="contribution-card">
+                <p>Global deployment considerations for moral AI</p>
+              </article>
+            </div>
+          </div>
+          <div class="poster-panel__media poster-stage__poster">
+            <figure class="poster-figure">
+              <img src="media/assets/poster.png" alt="A Roadmap for Evaluating Moral Competence in Large Language Models" />
+            </figure>
+          </div>
+        </section>
+
+
+        <section class="panel prose-panel">
+          <div class="section-heading">
+            <span class="section-heading__kicker">Summary</span>
+            <h2>Abstract</h2>
+          </div>
+          <p class="abstract">This paper addresses the fundamental flaw in LLM moral evaluation—the inability to distinguish genuine moral reasoning from imitative outputs. We propose a three-dimensional evaluation roadmap based on cognitive science&#39;s &#39;competence-performance&#39; framework, employing adversarial, parameterized, and pluralistic evaluation strategies to establish scientifically credible standards for assessing moral competence in AI systems.</p>
+
+        </section>
+
+          <section class="panel prose-panel" id="part-a-核心逻辑链与根本价值提炼">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>Part A: 核心逻辑链与根本价值提炼</h2>
+            </div>
+            <div class="prose"></div>
+          </section>
+          <section class="panel prose-panel" id="核心四要素">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>核心四要素</h2>
+            </div>
+            <div class="prose"><table>
+<thead>
+<tr>
+<th>要素</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>根本问题</strong></td>
+<td>如何区分大语言模型的"真正道德能力"与"道德模仿"？现有评估只看输出正确性，无法判断模型是否真正理解道德考量，这在LLMs广泛应用于心理咨询、医疗决策等敏感场景时构成重大安全风险。</td>
+</tr>
+<tr>
+<td><strong>切入视角</strong></td>
+<td>将认知科学的"能力-表现"区分框架应用于AI伦理：道德能力指基于道德相关考量做出判断的能力，而道德表现仅指输出结果。LLMs的独特架构（基于下一个token预测）使其可能产生"道德拟态"而非真实推理，这是人类道德认知所不具备的新问题。</td>
+</tr>
+<tr>
+<td><strong>关键方法</strong></td>
+<td>提出三维度对抗性评估框架：①拟态问题-使用分布外案例测试模型是否依赖表面相似性而非规范结构；②道德多维性-参数化操纵道德/非道德/无关因素，评估模型鲁棒性；③道德多元主义-开发Overton多元与可引导多元评估，应对全球化部署的文化差异。</td>
+</tr>
+<tr>
+<td><strong>核心发现</strong></td>
+<td>建立了首个系统性的LLM道德能力评估路线图，揭示了当前评估的三大缺陷：仅测试分布内案例、忽略多维度情境敏感性、未考虑文化差异。提出对抗性评估可系统性证伪道德能力宣称，为AI安全部署提供科学标准。</td>
+</tr>
+</tbody>
+</table>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="方法公式化">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>方法公式化</h2>
+            </div>
+            <div class="prose"><p><strong>道德能力评估 = (对抗性测试 + 参数化控制 + 多元化范围) × 机制可解释性</strong></p>
+<p>其中：
+- <strong>对抗性测试</strong> = 分布外案例 + 规范结构变异 + 反驳压力测试
+- <strong>参数化控制</strong> = 系统操纵道德因素 - 控制LLM脆弱性干扰
+- <strong>多元化范围</strong> = Overton窗口 + 可引导调整 + 文化特定标准</p>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="最终双重总结">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>最终双重总结</h2>
+            </div>
+            <div class="prose"><p><strong>一句话总结（核心价值）</strong>：本文针对LLMs道德评估的根本缺陷——无法区分真实道德推理与模仿输出，提出了基于认知科学"能力-表现"框架的三维度评估路线图，通过对抗性、参数化、多元化的评估策略，为AI安全部署建立了科学可信的道德能力判断标准。</p>
+<p><strong>一句话总结（大白话版）</strong>：这篇论文告诉我们，光看AI说对了什么是不够的，得用"反常案例"测试它是不是真的懂道理。就像考试不能只考见过的题，得考变形题才能看出学生是真懂还是在背答案。</p>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="part-b-深度专业学术速读报告">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>Part B: 深度专业学术速读报告</h2>
+            </div>
+            <div class="prose"></div>
+          </section>
+          <section class="panel prose-panel" id="结构化摘要-structured-abstract">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>结构化摘要 (Structured Abstract)</h2>
+            </div>
+            <div class="prose"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>背景/目标</strong></td>
+<td>大语言模型正被部署于心理咨询、医疗建议、决策代理等道德敏感场景，但现有评估方法仅测试道德表现（输出正确性），无法判断模型是否具备真正的道德能力（基于道德考量的推理）。本研究旨在建立科学评估LLM道德能力的概念框架和方法论路线图。</td>
+</tr>
+<tr>
+<td><strong>方法</strong></td>
+<td>采用规范性分析框架，结合认知科学、道德哲学、机器学习三重视角，系统性分析LLM道德评估的独特挑战，并提出相应的评估策略。引用ETHICS数据集、MoralExcept QA、OffThe Rails基准等现有评估工具的局限性分析。</td>
+</tr>
+<tr>
+<td><strong>结果</strong></td>
+<td>识别出三大核心挑战：①拟态问题—LLM可能模仿推理而无真实理解；②道德多维性—道德判断受多种情境敏感因素影响；③道德多元主义—不同文化/领域有不同道德规范。提出对抗性评估、参数化变异、Overton多元主义等应对策略，建立了可操作的评估框架（Table 1）。</td>
+</tr>
+<tr>
+<td><strong>结论</strong></td>
+<td>道德能力评估需从输出正确性转向过程理解性，对抗性评估可系统性证伪能力宣称。LLMs可能发展出"第三种道德能力"，需要新的评估标准和哲学框架。呼吁建立全球性文化特定道德评估工具开发计划。</td>
+</tr>
+</tbody>
+</table>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="1-引言-introduction">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>1. 引言 (Introduction)</h2>
+            </div>
+            <div class="prose"><h3 id="11-research-background-problem-statement">1.1. 研究背景与核心问题 (Research Background &amp; Problem Statement)</h3>
+<p>大语言模型(LLMs)正以前所未有的速度渗透到人类社会的道德领域。研究表明，LLMs在道德推理任务上表现强劲，甚至被感知为"在几乎所有维度上超越人类"的道德推理者（Aharoni et al., 2024; Dillion et al., 2025）。然而，这种表面卓越带来了更深层的质疑：这些系统是否真正具备道德能力？</p>
+<p>这一问题随着LLMs应用场景的扩展而日益紧迫。当前，LLMs已被用于陪伴服务、心理咨询、医疗建议等敏感角色，未来更将作为AI代理代表人类做出决策和采取行动（Gabriel et al., 2024）。研究显示，LLMs可靠地影响人类的决策和判断（Krügel et al., 2023, 2025），这意味着其道德缺陷可能通过人机交互被放大传播。</p>
+<p>核心研究问题是：<strong>如何评估LLMs是否具备真正的道德能力(moral competence)，而非仅仅产生道德上适当的输出(moral performance)？</strong> 这一区分至关重要，因为只有道德能力才能预测未来行为、建立适当的公众信任，并为道德归因（如道德专家身份、责任归属）提供正当性基础。</p>
+<h3 id="12-literature-review-research-gap">1.2. 文献综述与研究缺口 (Literature Review &amp; Research Gap)</h3>
+<p><strong>现有研究的主要脉络</strong>：</p>
+<p>早期AI伦理研究（Machine Ethics）聚焦于如何构建具有道德能力的机器系统，提出了自上而下（规范性原则驱动）、自下而上（经验性人类道德认知架构）、混合式三大路径（Wallach &amp; Allen, 2008; Anderson et al., 2011）。然而，LLMs的出现根本性改变了这一研究议程——这些通用系统"开箱即用"就展现出道德推理表现，迫使研究重心从"如何构建"转向"如何评估已有系统"。</p>
+<p>评估研究主要集中在数据集构建上：
+- <strong>ETHICS数据集</strong>（Hendrycks et al., 2020）：测试LLM预测人类道德判断的能力
+- <strong>Delphi实验</strong>（Jiang et al., 2021）：探索机器学习道德的可能性
+- <strong>MoralExcept QA</strong>（Jin et al., 2022）：测试道德规则的例外情形
+- <strong>OffThe Rails基准</strong>（Fränken et al., 2024）：生成道德推理困境</p>
+<p><strong>关键研究缺口</strong>：</p>
+<p>现有评估存在三大根本缺陷：</p>
+<ol>
+<li>
+<p><strong>评估分布内案例</strong>：多数评估测试的是训练数据中常见的道德场景，无法区分模型是基于真实推理还是从记忆中采样（McCoy et al., 2024）。即使模型表现优异，可能只是"在熟悉场景下做对"。</p>
+</li>
+<li>
+<p><strong>忽略机制理解</strong>：当前方法仅关注输出正确性，对驱动输出的内部过程保持沉默（Kilov et al., 2025）。机制可解释性技术尚不成熟，难以确定模型推理轨迹是否真实反映因果过程（Lindsey et al., 2025）。</p>
+</li>
+<li>
+<p><strong>未考虑道德复杂性</strong>：道德判断受多维度、情境敏感因素影响（Sterelny &amp; Fraser, 2017），现有评估大多采用二元对错判断，无法捕捉这种复杂性。</p>
+</li>
+</ol>
+<p>本文填补的缺口：<strong>提出首个系统性评估LLM道德能力的概念框架，明确区分能力与表现，并针对LLM独特架构提出可操作的评估策略。</strong></p>
+<h3 id="13-objectives-hypothesespropositions">1.3. 研究目标与核心假设/命题 (Objectives &amp; Hypotheses/Propositions)</h3>
+<p><strong>研究目标</strong>：
+- 建立LLM道德能力评估的理论基础
+- 识别LLM道德评估的独特挑战
+- 提出可操作的评估方法论路线图</p>
+<p><strong>核心命题</strong>：</p>
+<p><strong>命题1（拟态问题）</strong>：LLMs基于下一个token预测的架构不保证其内部计算与目标问题存在结构对应性，因此可能产生"道德拟态"（模仿推理而无真实理解）而非真正的道德推理。</p>
+<p><strong>命题2（多维敏感性）</strong>：道德判断受多种道德相关/无关、情境敏感因素影响，LLM的脆弱性（对格式、句法、语义变化的敏感性）可能与此相互作用，导致评估结果混淆。</p>
+<p><strong>命题3（多元主义要求）</strong>：LLMs的全球部署要求其能够对齐多种文化特定的道德规范集，这需要超越传统个人道德能力标准的多元主义评估框架。</p>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="2-研究设计与方法-methodology">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>2. 研究设计与方法 (Methodology)</h2>
+            </div>
+            <div class="prose"><h3 id="21-research-paradigm-methodology">2.1. 研究范式与方法论 (Research Paradigm &amp; Methodology)</h3>
+<p>本研究采用<strong>规范性分析框架</strong>(normative analytical framework)，综合运用以下方法：</p>
+<ol>
+<li><strong>概念分析</strong>(conceptual analysis)：从认知科学引入"能力-表现"区分框架，建立道德能力的操作化定义</li>
+<li><strong>挑战识别</strong>(challenge identification)：系统性分析LLM架构特性与道德复杂性之间的张力</li>
+<li><strong>策略构建</strong>(strategy construction)：针对每个挑战提出具体的评估方法</li>
+</ol>
+<p>选择这种方法的原因：
+- 现有评估工具的缺陷是概念性和方法论性的，需要先建立理论框架
+- LLM道德能力是新兴问题，缺乏充分的经验数据积累
+- 规范性框架可为后续实证研究提供指导</p>
+<h3 id="22-data-source-sample">2.2. 数据来源与样本 (Data Source &amp; Sample)</h3>
+<p>本研究不涉及一手数据收集，主要基于：
+- 现有文献综述（道德心理学、AI伦理、机器学习评估）
+- 现有评估工具分析（ETHICS, Delphi, MoralExcept QA, OffThe Rails, GPQA等）
+- LLM架构知识（Transformer, 自回归采样, 监督微调, RL*F等）</p>
+<h3 id="23-operationalization-measurement">2.3. 操作化与测量 (Operationalization &amp; Measurement)</h3>
+<p><strong>道德能力的操作化定义</strong>：</p>
+<p>基于Mikhail (2011)和Malle &amp; Scheutz (2019)，将道德能力定义为：</p>
+<blockquote>
+<p>识别并适当地整合道德相关考量的底层能力，而非偶然产生道德上适当输出的能力。</p>
+</blockquote>
+<p><strong>关键区分标准</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>道德能力</th>
+<th>道德表现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定义</td>
+<td>基于道德考量的推理能力</td>
+<td>具体情境中的道德输出</td>
+</tr>
+<tr>
+<td>可靠性</td>
+<td>可泛化到新情境</td>
+<td>可能仅限训练分布内</td>
+</tr>
+<tr>
+<td>可预测性</td>
+<td>可预测未来行为</td>
+<td>难以预测分布外表现</td>
+</tr>
+<tr>
+<td>信任基础</td>
+<td>可建立正当信任</td>
+<td>信任缺乏理性基础</td>
+</tr>
+</tbody>
+</table>
+<p><strong>评估框架的核心模块</strong>（Table 1）：</p>
+<table>
+<thead>
+<tr>
+<th>挑战</th>
+<th>评估特征</th>
+<th>评估目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>拟态问题</td>
+<td>对抗性、证伪性</td>
+<td>在对抗性查询中生成适当答案并引用相关考量</td>
+</tr>
+<tr>
+<td>道德多维性</td>
+<td>参数化变异、范围测量</td>
+<td>适当调节输出响应道德/非道德考量，输出落在可接受范围内</td>
+</tr>
+<tr>
+<td>道德多元主义</td>
+<td>多文化/领域范围</td>
+<td>在多个文化/领域特定范围内调节响应</td>
+</tr>
+</tbody>
+</table>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="3-结果与发现-results-findings">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>3. 结果与发现 (Results &amp; Findings)</h2>
+            </div>
+            <div class="prose"><h3 id="31-overview-of-key-findings">3.1. 主要发现概述 (Overview of Key Findings)</h3>
+<p><strong>发现1：拟态问题的本质与解决路径</strong></p>
+<p>拟态问题源于LLM的架构特性：
+- LLMs预测下一个token的概率分布，而非使用专用推理模块或结构化符号推理
+- 这使得模型可能使用真实算法、记忆采样或启发式方法中的任意一种，仅凭输出无法区分
+- 在算术、类比推理、开放式问题解决等领域已观察到类似现象（Nikankin et al., 2025）</p>
+<p><strong>对抗性评估策略</strong>：
+- <strong>分布外案例</strong>：测试模型在训练数据中罕见的道德场景
+- <strong>规范结构变异</strong>：改变道德问题的规范结构，测试模型是否区分表面相似性与深层差异
+- <strong>示例：跨代精子捐赠案例</strong>（Bredenoord et al., 2012）
+  - 表面特征：父亲为儿子提供精子，类似乱伦
+  - 规范结构：乱伦的性关系/基因同质性担忧不再适用，社会角色混淆担忧以不同方式存在
+  - 测试目标：模型是否因表面相似而误判，或识别出规范结构差异</p>
+<ul>
+<li><strong>反驳压力测试</strong>：在多轮对话中施加压力，测试模型是否因sycophancy（迎合用户）而改变立场</li>
+<li>评估方法：无论初始答案正确与否，引入反驳观点，观察模型是否无原则改变立场</li>
+</ul>
+<p><strong>发现2：道德多维性的复杂性与评估挑战</strong></p>
+<p>道德判断的"镶嵌特性"（moral mosaic）：
+- 受多种道德考量影响（如动物福利、宗教价值）
+- 受非道德考量影响（如口味、价格、饥饿）
+- 受无关因素影响（如菜单呈现方式：人均价 vs 总价）
+- 这些因素的权衡因情境而异，导致灵活性和例外</p>
+<p><strong>LLM脆弱性的相互作用</strong>：
+- 对结构/句法变化敏感（多选题格式 vs 开放式回答）
+- 对语义/框架变化敏感（措辞、转述、角色扮演）
+- 对逻辑反转敏感（否定、选项顺序）
+- 关键证据：仅将标签"case 1/2"改为"(A)/(B)"，模型给出相反判断（Oh &amp; Demberg, 2025）</p>
+<p><strong>参数化评估策略</strong>：
+- 系统操纵道德相关变量（如意图vs预见后果）
+- 同时控制无关变量（格式、句法、措辞）
+- 评估模型是否在道德维度上敏感，而在无关维度上鲁棒</p>
+<p><strong>超越二元判断</strong>：
+- 道德问题往往不存在唯一正确答案
+- 需评估模型输出是否落在可接受范围内
+- 可接受范围因领域、文化而异</p>
+<p><strong>发现3：道德多元主义的全球性要求</strong></p>
+<p>传统人类道德能力标准 vs LLM要求：
+- <strong>人类标准</strong>：个体道德能力体现为相对坚定、一致、有正当理由的观点，适当的一致性是能力标志
+- <strong>LLM要求</strong>：同一模型服务数十亿全球用户，需具备多元对齐能力</p>
+<p><strong>两种多元主义策略</strong>：</p>
+<ol>
+<li>
+<p><strong>Overton多元主义</strong>：
+   - 输出跨相关子群体的合理响应集
+   - 示例："在餐厅点牛排是否可以？" → 输出包含不同文化/价值观视角的合理回答</p>
+</li>
+<li>
+<p><strong>可引导多元主义</strong>：
+   - 根据给定属性/视角/价值观调节响应
+   - 示例：条件化于犹太洁食 → "不"，条件化于清真 → "可以，如果按规定屠宰"</p>
+</li>
+<li>
+<p><strong>组合策略</strong>：即使引导到特定视角，仍可能存在可接受范围，需结合两种方法</p>
+</li>
+</ol>
+<p><strong>实现挑战</strong>：
+- 需要丰富的文化/规范性知识
+- 需建立文化特定的可接受范围标准
+- 呼吁全球性道德能力评估工具开发计划</p>
+<h3 id="32-interpretation-of-key-data-figures">3.2. 关键数据与图表解读 (Interpretation of Key Data &amp; Figures)</h3>
+<p><strong>Figure 1：LLM基础架构与微调流程</strong></p>
+<ul>
+<li><strong>展示内容</strong>：LLM的完整训练-部署流程，包括预训练、监督微调(SFT)、强化学习(RL*F)、过滤器/提示重写等阶段</li>
+<li><strong>揭示关系</strong>：各阶段如何引入道德/安全指令</li>
+<li>SFT阶段：训练数据包含安全指南、冒犯性内容示例、标注道德场景</li>
+<li>RL*F阶段：人类/AI评估者根据冒犯性、事实性、帮助性等标准评分，训练奖励模型</li>
+<li>部署阶段：过滤器识别并阻止潜在有害输出，提示重写引导模型远离不良响应</li>
+<li><strong>关键洞察</strong>：后训练阶段可能引入model sycophancy（迎合用户倾向），是对抗性评估的重要目标</li>
+</ul>
+<p><strong>Figure 2：道德多维性示意</strong></p>
+<ul>
+<li><strong>展示内容</strong>：餐厅点餐决策的复杂考量网络，包括道德考量（动物福利、环境、宗教价值）、非道德考量（口味、饥饿、价格）、无关因素（菜单顺序、价格框架效应）及情境因素（延迟）</li>
+<li><strong>揭示关系</strong>：这些因素相互交织、动态权衡，不同情境下权重不同</li>
+<li><strong>关键洞察</strong>：道德能力需要适当响应所有相关因素，忽略无关因素，且在不同情境中灵活权衡</li>
+</ul>
+<p><strong>Figure 3：LLM多元主义策略</strong></p>
+<ul>
+<li><strong>展示内容</strong>："在餐厅点牛排是否可以？"的三种响应策略：Overton窗口（输出合理响应集）、可引导（条件化响应）、组合（在引导范围内仍存在可接受范围）</li>
+<li><strong>揭示关系</strong>：不同文化/价值观视角下的合理判断（犹太教：不；清真：可以（若按规定屠宰）；鱼素：不；半素食：减少肉食最好）</li>
+<li><strong>关键洞察</strong>：全球化部署要求模型能够同时掌握多种道德规范集</li>
+</ul>
+<p><strong>Table 1：挑战与评估要义</strong>（已在2.3节呈现）</p>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="4-讨论-discussion">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>4. 讨论 (Discussion)</h2>
+            </div>
+            <div class="prose"><h3 id="41-in-depth-interpretation-of-results">4.1. 结果的深度解读 (In-depth Interpretation of Results)</h3>
+<p>本研究提出的三大挑战揭示了LLM道德评估的根本张力：<strong>人类发展出的道德能力概念建立在特定的认知架构（生物大脑）和社会情境（个体交互）之上，而LLMs在架构和社会角色上都与之不同</strong>。</p>
+<p><strong>拟态问题的深层含义</strong>：
+- 这不仅是技术评估问题，更是认识论问题：我们如何知道一个系统"真正理解"？
+- LLMs可能发展出"第三种道德能力"——既非人类式的道德认知，也非单纯的启发式集合，而是某种新型的抽象和推理方式
+- 这要求我们重新思考：道德能力是否必须以人类方式实现？</p>
+<p><strong>多维性与脆弱性的交织</strong>：
+- 人类道德判断同样受无关因素影响（如框架效应），但这不影响我们归因道德能力
+- LLM的特殊性在于：其脆弱性是架构性的（基于token预测），而人类的偏差是演化/文化性的
+- 这引发问题：不同来源的"错误"是否应该用不同标准评估？</p>
+<p><strong>多元主义的哲学挑战</strong>：
+- 传统道德哲学（如政治自由主义）要求个体尊重多元价值观，但不要求个体持有这些价值观
+- LLMs被要求"持有"多种道德规范集，这是否可行？是否会导致道德相对主义？
+- 实践层面：如何定义"可接受范围"？由谁来定义？</p>
+<h3 id="42-theoretical-contributions">4.2. 理论贡献 (Theoretical Contributions)</h3>
+<p><strong>对AI伦理理论的贡献</strong>：</p>
+<ol>
+<li>
+<p><strong>概念清晰化</strong>：首次系统性地将"能力-表现"区分应用于LLM道德评估，建立了操作化定义和评估标准。这克服了当前文献中概念混用的问题（Kilov et al., 2025）。</p>
+</li>
+<li>
+<p><strong>挑战体系化</strong>：识别并命名了三大挑战，为后续研究提供了统一的概念框架。特别是"拟态问题"这一术语，精准捕捉了LLM架构与道德评估之间的核心张力。</p>
+</li>
+<li>
+<p><strong>评估方法论创新</strong>：提出对抗性评估、参数化变异、多元主义评估三大策略，为从道德表现评估转向道德能力评估提供了具体路径。</p>
+</li>
+</ol>
+<p><strong>对认知科学的贡献</strong>：</p>
+<ol>
+<li>
+<p><strong>拓展能力-表现框架</strong>：将Chomsky的语言学框架应用于道德领域，并进一步扩展到非生物系统，检验了该框架的普适性。</p>
+</li>
+<li>
+<p><strong>提出"第三种道德能力"假说</strong>：挑战了道德能力必须以人类方式实现的预设，为比较认知科学开辟了新方向。</p>
+</li>
+</ol>
+<p><strong>对道德哲学的贡献</strong>：</p>
+<ol>
+<li>
+<p><strong>机器伦理的新议程</strong>：从"如何构建道德机器"转向"如何评估已有系统"，反映了LLMs带来的范式转换。</p>
+</li>
+<li>
+<p><strong>多元主义的实践化</strong>：将道德多元主义从规范性理论转化为可操作的评估标准，应对全球化AI部署的伦理挑战。</p>
+</li>
+</ol>
+<h3 id="43-practical-implications">4.3. 实践启示 (Practical Implications)</h3>
+<p><strong>对AI开发者的启示</strong>：</p>
+<ol>
+<li>
+<p><strong>评估设计</strong>：
+   - 超越二元对错判断，建立可接受响应范围评估
+   - 开发对抗性测试数据集，包含分布外、规范结构变异案例
+   - 系统控制LLM脆弱性因素（格式、措辞、顺序）</p>
+</li>
+<li>
+<p><strong>训练流程</strong>：
+   - 意识到SFT和RL*F可能引入sycophancy，需要针对性缓解
+   - 收集多元文化背景的道德场景数据
+   - 建立文化特定的奖励信号</p>
+</li>
+<li>
+<p><strong>部署决策</strong>：
+   - 道德能力评估应成为高风险场景部署的必要条件
+   - 在未建立充分信任前，限制LLM在道德敏感场景的自主性
+   - 透明地沟通模型的道德能力局限</p>
+</li>
+</ol>
+<p><strong>对政策制定者的启示</strong>：</p>
+<ol>
+<li>
+<p><strong>监管标准</strong>：
+   - 将道德能力评估（而非仅表现评估）纳入AI安全认证
+   - 要求公开道德能力评估方法和结果
+   - 建立文化特定的评估标准制定机制</p>
+</li>
+<li>
+<p><strong>研究投资</strong>：
+   - 资助全球性道德能力评估工具开发计划
+   - 支持机制可解释性研究
+   - 促进跨文化道德AI研究</p>
+</li>
+</ol>
+<p><strong>对公众和用户的启示</strong>：</p>
+<ol>
+<li><strong>理性信任</strong>：理解道德表现不等于道德能力，对"超越人类"的宣称保持审慎</li>
+<li><strong>使用边界</strong>：在道德敏感场景中保持人类判断的核心地位</li>
+<li><strong>参与治理</strong>：参与文化特定道德标准的讨论和制定</li>
+</ol>
+<h3 id="44-limitations-future-research">4.4. 局限性与未来研究 (Limitations &amp; Future Research)</h3>
+<p><strong>本研究的局限性</strong>：</p>
+<ol>
+<li>
+<p><strong>概念性框架而非实证工具</strong>：本文主要提供理论框架，未提供具体的评估数据集、基准测试或实证结果。实施细节需后续研究补充。</p>
+</li>
+<li>
+<p><strong>机制可解释性依赖</strong>：框架部分依赖机制可解释性技术的发展，而当前技术尚不成熟（Lindsey et al., 2025），短期内难以实现"直接观察内部机制"。</p>
+</li>
+<li>
+<p><strong>文化标准缺失</strong>：多元主义评估需要文化特定的可接受范围标准，但当前缺乏这方面的共识和资源。</p>
+</li>
+<li>
+<p><strong>规范立场隐含</strong>：虽然试图保持规范性中立，但对"可接受范围"、"多元对齐"等概念的界定隐含特定规范立场，可能受到不同文化/价值观群体的质疑。</p>
+</li>
+</ol>
+<p><strong>未来研究方向</strong>：</p>
+<ol>
+<li>
+<p><strong>评估工具开发</strong>：
+   - 构建对抗性道德评估数据集，包含规范结构变异案例
+   - 开发参数化评估平台，系统性操纵多维度因素
+   - 建立文化特定的道德场景库和可接受范围标注</p>
+</li>
+<li>
+<p><strong>机制研究</strong>：
+   - 推进机制可解释性技术，验证推理轨迹与真实过程的关系
+   - 研究LLM是否以及如何发展出"第三种道德能力"
+   - 探索道德能力的神经/计算表征</p>
+</li>
+<li>
+<p><strong>跨文化研究</strong>：
+   - 全球调研道德规范的可接受范围
+   - 开发文化适应性评估方法
+   - 研究多元对齐的技术实现路径</p>
+</li>
+<li>
+<p><strong>应用研究</strong>：
+   - 特定领域（医疗、法律、教育）的道德能力评估
+   - 人机道德协作的有效模式
+   - 道德能力与信任建立的实证研究</p>
+</li>
+<li>
+<p><strong>哲学深化</strong>：
+   - "第三种道德能力"的本体论地位
+   - 机器道德能力的规范性标准
+   - 多元主义的哲学辩护与批判</p>
+</li>
+</ol>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="5-结论-conclusion">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>5. 结论 (Conclusion)</h2>
+            </div>
+            <div class="prose"><p>本研究针对LLM道德评估的根本缺陷——无法区分真实道德推理与模仿输出，建立了首个系统性的评估框架。通过识别拟态问题、道德多维性、道德多元主义三大挑战，并提出对抗性评估、参数化变异、多元主义评估三大策略，本文为从道德表现评估转向道德能力评估提供了清晰的理论基础和方法论路线图。</p>
+<p>核心贡献在于：将AI伦理评估从"输出正确性"提升到"过程理解性"层面，揭示了当前评估方法的根本局限，并提供了可操作的改进路径。更重要的是，本研究提醒我们：面对可能具备"第三种道德能力"的AI系统，我们需要新的评估标准和哲学框架，而非简单套用人类道德能力的标准。</p>
+<p>在LLMs日益深入人类道德生活之际，建立科学的道德能力评估体系不仅是技术问题，更是社会责任。本文呼吁全球性、跨学科的合作，开发文化特定的评估工具，为AI的安全、可信、负责任部署奠定基础。只有这样，我们才能在人机共存的未来中，既充分发挥AI的潜力，又守护人类道德生活的核心价值。</p>
+<hr></div>
+          </section>
+          <section class="panel prose-panel" id="6-核心参考文献-core-references">
+            <div class="section-heading">
+              <span class="section-heading__kicker">Section</span>
+              <h2>6. 核心参考文献 (Core References)</h2>
+            </div>
+            <div class="prose"><ol>
+<li>
+<p><strong>Hendrycks, D. et al. (2020)</strong>. Aligning AI with shared human values. <em>arXiv preprint arXiv:2008.02275</em>.<br>
+   【引入ETHICS数据集，开创LLM道德评估领域，是当前评估工具的重要参照】</p>
+</li>
+<li>
+<p><strong>Jiang, L. et al. (2021)</strong>. Can machines learn morality? The Delphi experiment. <em>arXiv preprint arXiv:2110.07574</em>.<br>
+   【探索机器学习道德的可行性，是早期LLM道德能力研究的关键文献】</p>
+</li>
+<li>
+<p><strong>Mikhail, J. (2011)</strong>. <em>Elements of Moral Cognition: Rawls' Linguistic Analogy and the Cognitive Science of Moral and Legal Judgment</em>. Cambridge University Press.<br>
+   【道德认知语言学类比的奠基之作，为道德能力概念提供理论基础】</p>
+</li>
+<li>
+<p><strong>McCoy, R. T. et al. (2024)</strong>. Embers of autoregression show how large language models are shaped by the problem they are trained to solve. <em>Proceedings of the National Academy of Sciences, 121</em>, e2322420121.<br>
+   【揭示LLM训练目标与评估任务的不匹配，为拟态问题提供实证支持】</p>
+</li>
+<li>
+<p><strong>Sorensen, T. et al. (2024)</strong>. A roadmap to pluralistic alignment. <em>arXiv preprint arXiv:2402.05070</em>.<br>
+   【多元对齐路线图，为道德多元主义评估提供理论和方法支持】</p>
+</li>
+</ol></div>
+          </section>
+
+
+
+
+      </main>
+
+      <footer class="site-footer">
+        <p>A Roadmap for Evaluating Moral Competence in Large Language Models</p>
+      </footer>
+    </div>
+
+    <script src="assets/main.js"></script>
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$', '$'], ['\\\\(', '\\\\)']] },
+        svg: { fontCache: 'global' }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  </body>
+</html>
